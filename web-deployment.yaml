@@ -6,7 +6,7 @@ metadata:
     app: web
     course: OPS300
 spec:
-  replicas: 3
+  replicas: 4
   selector:
     matchLabels:
       app: web
